@@ -94,6 +94,9 @@ Inspirado en la necesidad de controlar el comportamiento de sistemas autónomos,
 
 ```bash
 agents/
-└── agents.md   # Definición de reglas y principios
+├── agents.md
+├── agents.yaml
+├── agents.json
+├── system_prompt.txt 
 ```
 
